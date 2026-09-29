@@ -47,7 +47,7 @@
     <a href="https://twitter.com/thegameboyss" target="_blank">
       <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="40" width="40" />
     </a>
-    <a href="https://linkedin.com/in/jonas-doyen-99a2662a4" target="_blank">
+    <a href="https://www.linkedin.com/in/jamie-doyen-99a2662a4" target="_blank">
       <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="40" />
     </a>
     <a href="https://instagram.com/slaapkop10" target="_blank">
