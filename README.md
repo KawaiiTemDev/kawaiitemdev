@@ -5,32 +5,29 @@
 </head>
 <body>
 
-<h1>✨ Greetings, dear traveller! ✨</h1>
+<h1> Greetings, dear traveller! </h1>
 <h1>My name is Jamie </h2>
-<h3>A creative game developer-in-the-making from Belgium 🌸</h3>
+<h3>A creative game developer-in-the-making from Belgium </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=kawaiitemdev&label=🌟%20Profile%20Views%20🌟&color=ff69b4&style=flat" alt="kawaiitemdev" />
 </p>
 
 <div class="section">
-  <h3>💌 About Me:</h3>
-  <p>🌷 aspiring transfem indie game developer, digital artist and a creative soul.</p>
-  <p>🎮 passionate about creating heartfelt games.</p>
-  <p>🌸 Lover of rhythm games, indie RPGs, and music <sub>(mostly metal!)</sub>.</p>
+  <h3> About Me:</h3>
+  <p> aspiring transfem indie game developer, digital artist and a creative soul.</p>
+  <p> passionate about creating heartfelt games.</p>
+  <p> Lover of rhythm games, indie RPGs, and music <sub>(mostly metal!)</sub>.</p>
 </div>
 
 <div class="section">
-  <h3>🌟 My Toolbox:</h3>
+  <h3> My Toolbox:</h3>
   <div class="toolbox">
     <a href="https://www.blender.org/" target="_blank" rel="noreferrer">
       <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="Blender" width="40" height="40"/>
     </a>
     <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
       <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="C#" width="40" height="40"/>
-    </a>
-    <a href="https://www.python.org" target="_blank" rel="noreferrer">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
     </a>
     <a href="https://unity.com/" target="_blank" rel="noreferrer">
       <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="Unity" width="40" height="40"/>
@@ -42,7 +39,7 @@
 </div>
 
 <div class="section">
-  <h3>💖 Connect with Me:</h3>
+  <h3> Connect with Me:</h3>
   <div class="social">
     <a href="https://twitter.com/thegameboyss" target="_blank">
       <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Twitter" height="40" width="40" />
